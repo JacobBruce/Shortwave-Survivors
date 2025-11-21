@@ -1,0 +1,30 @@
+module Base {
+
+    item Money {
+        DisplayCategory = Junk,
+        Weight = 0.001,
+        Type = Normal,
+        DisplayName = Money,
+        Icon = Money,
+        WorldStaticModel = Money,
+    }
+
+    item SWSMoneyBand {
+        DisplayCategory = Junk,
+        Weight = 1.0,
+        Type = Drainable,
+        UseDelta = 0.001,
+        UseWhileEquipped = FALSE,
+        DisplayName = Money Band,
+        Icon = MoneyBills,
+    }
+
+    item SWSPackage {
+        DisplayCategory = Junk,
+        Weight = 1.0,
+        Type = Normal,
+        DisplayName = Package,
+        Icon = ParcelPackage,
+    }
+
+}

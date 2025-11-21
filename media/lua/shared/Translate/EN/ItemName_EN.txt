@@ -1,0 +1,6 @@
+ItemName_EN = {
+
+	ItemName_Base.SWSPackage = "Package",
+	ItemName_Base.SWSMoneyBand = "Money Band"
+
+}
